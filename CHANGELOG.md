@@ -15,6 +15,11 @@ issues each entry cites.
 
 - **This fork is Senda Context Memory, in the SendaLab identity.** The interface, the sign-in page, the messages of the pool and the connector now carry the name Senda Context Memory and the SendaLab design system: the névoa and black palette, Funnel Display and Funnel Sans served with the site, the SendaLab symbol whose smile is the one holographic touch, the menu as a floating pill of glass, and the sign-in as a black section whose button to enter is the holographic highlight. A connector already added under the old name keeps working once it is pointed at the new address; its name in the assistant is the person's to change. The installation of SendaLab answers on `scm.sendalab.com.br`, the connector on `mcp.scm.sendalab.com.br`.
 
+### Fixed
+
+- **An installation can move to another domain.** `CERTIFICATE_GENERATION` gives the certificates new identities, so the new ones are made beside the old ones instead of replacing them in place. `RETAINED_EXPORTS` keeps the old exports of the network stack while the other stacks still import them. Deliver once with both set, then deliver again with only `CERTIFICATE_GENERATION`.
+- **The sign-in page accepts the drawings of the brand.** Cognito managed login refuses an SVG that carries `role` or `aria-label`; the lockups and the favicon it receives no longer carry them, and a test keeps them out.
+
 ## [0.28.0] - 2026-12-10
 
 ### Added
