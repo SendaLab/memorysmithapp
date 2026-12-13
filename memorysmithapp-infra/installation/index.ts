@@ -127,6 +127,19 @@ export interface EnvironmentConfig {
    * default endpoints without a relay, where Cognito sends (#559).
    */
   readonly senderAddress?: string;
+  /**
+   * A suffix for the construct ids of the certificates of the domain. Moving an
+   * installation to another domain replaces every certificate, and a strong
+   * export cannot change value while another stack imports it: a new
+   * generation creates the certificates beside the old ones, under new exports.
+   */
+  readonly certificateGeneration?: string;
+  /**
+   * Exports a previous delivery made, kept at the value they had while another
+   * stack still imports them: the first delivery after a move of domain keeps
+   * them, and the next one, with nothing importing them, drops them.
+   */
+  readonly retainedExports?: readonly { readonly name: string; readonly value: string }[];
   /** The OIDC provider of the account an installation trusts, which no stack of it owns. */
   readonly oidcProviderArn?: string;
   /** The issuer of the tokens of a GitLab pipeline, gitlab.com or a host of its own. */
@@ -428,6 +441,19 @@ export function installationEnvironmentOf(
   const oidcIssuer = value('GITLAB_ISSUER') || 'gitlab.com';
   const identityProvider = identityProviderOf(node, value);
   const relay = relayOf(value);
+  const generation = value('CERTIFICATE_GENERATION');
+  if (generation && !/^[A-Za-z0-9]{1,16}$/.test(generation)) {
+    throw new Error(`CERTIFICATE_GENERATION is "${generation}": up to 16 letters and digits.`);
+  }
+  const retained = value('RETAINED_EXPORTS')
+    .split(';')
+    .map((pair) => pair.trim())
+    .filter(Boolean)
+    .map((pair) => {
+      const at = pair.indexOf('=');
+      if (at < 1) throw new Error(`RETAINED_EXPORTS has "${pair}": each is name=value.`);
+      return { name: pair.slice(0, at).trim(), value: pair.slice(at + 1).trim() };
+    });
 
   return {
     name,
@@ -450,6 +476,8 @@ export function installationEnvironmentOf(
     oidcIssuer,
     ...(identityProvider ? { identityProvider } : {}),
     ...(relay ? { relay } : {}),
+    ...(generation ? { certificateGeneration: generation } : {}),
+    ...(retained.length ? { retainedExports: retained } : {}),
   };
 }
 
