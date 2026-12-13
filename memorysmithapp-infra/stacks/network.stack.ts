@@ -13,7 +13,7 @@
  * every host below is a name AWS gave.
  */
 
-import { CfnWaitConditionHandle, Duration, Stack, type StackProps } from 'aws-cdk-lib';
+import { CfnOutput, CfnWaitConditionHandle, Duration, Stack, type StackProps } from 'aws-cdk-lib';
 import * as acm from 'aws-cdk-lib/aws-certificatemanager';
 import { ComparisonOperator, Metric, TreatMissingData } from 'aws-cdk-lib/aws-cloudwatch';
 import * as route53 from 'aws-cdk-lib/aws-route53';
@@ -74,6 +74,12 @@ export class NetworkStack extends Stack {
     const zoneName = props.environment.hostedZoneName;
     const hosts = props.environment.hosts;
     const edge = props.edge ?? this;
+    // A move of domain creates the certificates under new ids (certificateGeneration).
+    const generation = props.environment.certificateGeneration ?? '';
+    const certificateId = (base: string): string => `${base}${generation}`;
+    for (const [index, kept] of (props.environment.retainedExports ?? []).entries()) {
+      new CfnOutput(this, `RetainedExport${index}`, { value: kept.value, exportName: kept.name });
+    }
     this.mcpDomainName = hosts?.mcp ?? `mcp.${zoneName}`;
     this.apiDomainName = hosts?.api ?? `api.${zoneName}`;
     this.siteDomainName = hosts?.site ?? `${zoneName}`;
@@ -133,7 +139,7 @@ export class NetworkStack extends Stack {
       // One certificate per distribution, with SANs covering its hosts. Public
       // ACM certificates cost nothing, and they renew themselves, which is why
       // none of them is ever handled by hand.
-      this.mcpCertificate = new acm.Certificate(this, 'McpCertificate', {
+      this.mcpCertificate = new acm.Certificate(this, certificateId('McpCertificate'), {
         domainName: this.mcpDomainName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
@@ -142,29 +148,29 @@ export class NetworkStack extends Stack {
        * Cognito wants this one in us-east-1, the same rule CloudFront has, and
        * `edge` is there.
        */
-      this.authCertificate = new acm.Certificate(edge, 'AuthCertificate', {
+      this.authCertificate = new acm.Certificate(edge, certificateId('AuthCertificate'), {
         domainName: this.authDomainName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
 
-      this.apiCertificate = new acm.Certificate(this, 'ApiCertificate', {
+      this.apiCertificate = new acm.Certificate(this, certificateId('ApiCertificate'), {
         domainName: this.apiDomainName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
 
-      this.uploadsCertificate = new acm.Certificate(edge, 'UploadsCertificate', {
+      this.uploadsCertificate = new acm.Certificate(edge, certificateId('UploadsCertificate'), {
         domainName: this.uploadsDomainName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
 
-      this.filesCertificate = new acm.Certificate(edge, 'FilesCertificate', {
+      this.filesCertificate = new acm.Certificate(edge, certificateId('FilesCertificate'), {
         domainName: this.filesDomainName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
 
       // The site answers on the apex alone, `www` being the website's (#508),
       // and its certificate names the apex alone (#509).
-      this.siteCertificate = new acm.Certificate(edge, 'SiteApexCertificate', {
+      this.siteCertificate = new acm.Certificate(edge, certificateId('SiteApexCertificate'), {
         domainName: zoneName,
         validation: acm.CertificateValidation.fromDns(zone),
       });
