@@ -9,7 +9,7 @@ export function BrandMark() {
       <img src="/symbol.svg" alt="" className="brand-symbol symbol-light" />
       <img src="/symbol-dark.svg" alt="" className="brand-symbol symbol-dark" />
       <span className="brand-word">
-        MemorySmith<span className="brand-suffix">.app</span>
+        senda<span className="brand-suffix"> context memory</span>
       </span>
     </>
   );
@@ -27,7 +27,7 @@ export function BrandHeading() {
       <img src="/symbol.svg" alt="" className="login-symbol symbol-light" />
       <img src="/symbol-dark.svg" alt="" className="login-symbol symbol-dark" />
       <h1 className="brand-word">
-        MemorySmith<span className="brand-suffix">.app</span>
+        senda<span className="brand-suffix"> context memory</span>
       </h1>
     </>
   );

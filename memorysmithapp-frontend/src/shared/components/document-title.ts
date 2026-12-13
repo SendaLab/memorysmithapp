@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { loadedRuntimeConfig } from '../config/runtime-config';
 
-const PRODUCT = 'MemorySmith';
+const PRODUCT = 'Senda Context Memory';
 
 /**
  * The title of the tab: what is open, then what holds it, then the product

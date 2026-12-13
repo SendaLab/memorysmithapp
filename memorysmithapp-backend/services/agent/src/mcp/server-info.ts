@@ -13,7 +13,7 @@ import { isProduction, type Deployment } from '@memorysmithapp/contracts';
 
 export const SERVER_NAME = 'memorysmith-mcp';
 
-const TITLE = 'MemorySmith.app';
+const TITLE = 'Senda Context Memory';
 
 const DESCRIPTION =
   'Structured knowledge we build and keep with the AI assistants we already use every day.';

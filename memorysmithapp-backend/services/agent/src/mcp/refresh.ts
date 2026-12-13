@@ -43,10 +43,10 @@ export function clientKind(connector: ConnectorIdentity | null): ClientKind {
 const STEPS: Readonly<Record<Exclude<ClientKind, 'other'>, string>> = {
   claude:
     'In Claude: open **Plugins**, then **Your plugins** and **Show all**, and in the `⋯` of ' +
-    'MemorySmith.app choose **Refresh tools list** (*Atualizar lista de ferramentas* in ' +
+    'Senda Context Memory choose **Refresh tools list** (*Atualizar lista de ferramentas* in ' +
     'Portuguese).',
   chatgpt:
-    'In ChatGPT: open **Settings → Plugins → MemorySmith.app**, and under **Manage app** press ' +
+    'In ChatGPT: open **Settings → Plugins → Senda Context Memory**, and under **Manage app** press ' +
     '**Refresh tools** (*Atualizar ferramentas* in Portuguese).',
 };
 

@@ -20,7 +20,7 @@ import { skillIndex } from './skills.js';
 
 export function serverInstructions(deployment: Deployment): string {
   const guide = [
-    'MemorySmith hosts notebooks of Markdown notes that say how they want to be written:',
+    'Senda Context Memory hosts notebooks of Markdown notes that say how they want to be written:',
     'a guidance for the notebook, and a description and a template for each folder.',
     '',
     'Call `whoami` before any other tool. It says who you act as, which notebooks you',

@@ -83,10 +83,10 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
     switch (kind) {
       case 'invitation':
         return {
-          subject: 'Your MemorySmith account',
+          subject: 'Your Senda Context Memory account',
           heading: 'Your account is ready',
           intro:
-            'An account on MemorySmith was created for this e-mail. MemorySmith keeps knowledge notebooks in Markdown and serves them to AI tools.',
+            'An account on Senda Context Memory was created for this e-mail. Senda Context Memory keeps knowledge notebooks in Markdown and serves them to AI tools.',
           credentialLabel: 'Temporary password',
           validity: 'The temporary password is valid for 7 days, and it works once.',
           ignore:
@@ -99,9 +99,9 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
         };
       case 'password-reset':
         return {
-          subject: 'Your MemorySmith code to set a new password',
+          subject: 'Your Senda Context Memory code to set a new password',
           heading: 'Set a new password',
-          intro: `Someone asked to set a new password for the MemorySmith account of this e-mail. Type the code below on the sign-in page of ${host}.`,
+          intro: `Someone asked to set a new password for the Senda Context Memory account of this e-mail. Type the code below on the sign-in page of ${host}.`,
           credentialLabel: 'Code',
           validity: 'The code is valid for 1 hour.',
           ignore:
@@ -110,9 +110,9 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
         };
       case 'confirmation':
         return {
-          subject: 'Your MemorySmith confirmation code',
+          subject: 'Your Senda Context Memory confirmation code',
           heading: 'Confirm your e-mail',
-          intro: 'Type the code below to confirm this e-mail on your MemorySmith account.',
+          intro: 'Type the code below to confirm this e-mail on your Senda Context Memory account.',
           credentialLabel: 'Code',
           validity: 'The code is valid for 24 hours.',
           ignore:
@@ -124,10 +124,10 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
   switch (kind) {
     case 'invitation':
       return {
-        subject: 'Sua conta no MemorySmith',
+        subject: 'Sua conta no Senda Context Memory',
         heading: 'Sua conta está pronta',
         intro:
-          'Uma conta no MemorySmith foi criada para este e-mail. O MemorySmith guarda cadernos de conhecimento em Markdown e os entrega a ferramentas de IA.',
+          'Uma conta no Senda Context Memory foi criada para este e-mail. O Senda Context Memory guarda cadernos de conhecimento em Markdown e os entrega a ferramentas de IA.',
         credentialLabel: 'Senha provisória',
         validity: 'A senha provisória vale por 7 dias e funciona uma vez.',
         ignore:
@@ -140,9 +140,9 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
       };
     case 'password-reset':
       return {
-        subject: 'Seu código do MemorySmith para definir uma nova senha',
+        subject: 'Seu código do Senda Context Memory para definir uma nova senha',
         heading: 'Definir uma nova senha',
-        intro: `Alguém pediu para definir uma nova senha na conta do MemorySmith deste e-mail. Digite o código abaixo na página de entrada de ${host}.`,
+        intro: `Alguém pediu para definir uma nova senha na conta do Senda Context Memory deste e-mail. Digite o código abaixo na página de entrada de ${host}.`,
         credentialLabel: 'Código',
         validity: 'O código vale por 1 hora.',
         ignore: 'Se não foi você, ignore esta mensagem: sem o código, sua senha continua a mesma.',
@@ -150,9 +150,10 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
       };
     case 'confirmation':
       return {
-        subject: 'Seu código de confirmação do MemorySmith',
+        subject: 'Seu código de confirmação do Senda Context Memory',
         heading: 'Confirme seu e-mail',
-        intro: 'Digite o código abaixo para confirmar este e-mail na sua conta do MemorySmith.',
+        intro:
+          'Digite o código abaixo para confirmar este e-mail na sua conta do Senda Context Memory.',
         credentialLabel: 'Código',
         validity: 'O código vale por 24 horas.',
         ignore: 'Se você não pediu, ignore esta mensagem: sem o código, nada muda.',
@@ -161,14 +162,14 @@ function wording(locale: AccountLocaleName, kind: Kind, host: string): Wording {
   }
 }
 
-/** The palette of the brand book: Papel behind, Tinta for text, Azul cofre for the door. */
-const PAPEL = '#EDEFEC';
-const TINTA = '#0E1526';
-const AZUL_COFRE = '#0F56D7';
+/** The SendaLab palette: névoa behind, the text tone for text, the solid primary for the door (a gradient does not survive every mail client). */
+const PAPEL = '#E3E4E5';
+const TINTA = '#141416';
+const AZUL_COFRE = '#5B4BDB';
 const CARD = '#FFFFFF';
 
-const DISPLAY = "'Space Grotesk', 'Segoe UI', Arial, sans-serif";
-const TEXT = "Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+const DISPLAY = "'Funnel Display', -apple-system, 'Segoe UI', Arial, sans-serif";
+const TEXT = "'Funnel Sans', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 const MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace";
 
 function escape(text: string): string {
@@ -210,7 +211,7 @@ function html(
 
   const rows = [
     row(
-      `<img src="${escape(`${site}/email/lockup.png`)}" width="190" height="32" alt="MemorySmith.app" style="display:block;border:0;">`,
+      `<img src="${escape(`${site}/email/lockup.png`)}" width="360" height="20" alt="Senda Context Memory" style="display:block;border:0;">`,
       'padding:32px 32px 8px;',
     ),
     row(
@@ -228,7 +229,7 @@ function html(
       ? [
           paragraph(words.invitation.next),
           row(
-            `<a href="${escape(site)}" style="display:inline-block;padding:12px 24px;background:${AZUL_COFRE};color:${CARD};font-family:${DISPLAY};font-size:15px;font-weight:500;text-decoration:none;border-radius:8px;">${escape(words.invitation.action)}</a>`,
+            `<a href="${escape(site)}" style="display:inline-block;padding:12px 24px;background:${AZUL_COFRE};color:${CARD};font-family:${DISPLAY};font-size:15px;font-weight:500;text-decoration:none;border-radius:999px;">${escape(words.invitation.action)}</a>`,
             'padding:24px 32px 0;',
           ),
         ]

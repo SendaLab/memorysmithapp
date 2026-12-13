@@ -495,7 +495,7 @@ export class IdentityStack extends Stack {
           category: 'FAVICON_SVG',
           colorMode,
           extension: 'SVG',
-          bytes: squareSymbol('symbol.svg'),
+          bytes: squareSymbol('favicon.svg'),
         },
         {
           category: 'FAVICON_ICO',

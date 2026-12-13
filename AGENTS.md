@@ -5,10 +5,11 @@ How an agent works in this repository. `.claude/CLAUDE.md` imports this file, so
 ## 1. Identity
 
 - **Name:** `memorysmithapp`, the product **MemorySmith**, served on `memorysmith.app`. Deployed resources keep the identifier `memorysmith` in their names.
+- **This fork:** `SendaLab/memorysmithapp` presents the product as **Senda Context Memory**, served on `scm.sendalab.com.br`, in the SendaLab identity carried by `memorysmithapp-frontend/src/brand-sendalab.css`; resources and code identifiers keep `memorysmith`, and what a person or an agent reads says Senda Context Memory.
 - **What it does:** hosts self-describing knowledge notebooks in Markdown, with structure, order and authoring Guidance declared as data, and serves them to AI tools through a remote MCP server, where the agent writes in a notebook obeying its Guidance and the Templates of its folders.
 - **Organisation:** [`memorysmithapp`](https://github.com/memorysmithapp). **Licence:** MIT, public repository.
 - **Version:** the `version` field of the root `package.json`, and nowhere else.
-- **Visual identity:** the brand book *Livro da marca v1* (Figma), carried into the tokens of `memorysmithapp-frontend/src/styles.css`. Never redraw the symbol, and never create a colour combination outside the four versions of the book.
+- **Visual identity:** in this fork, the SendaLab design system (`sendalab-project/design-system`), carried into `memorysmithapp-frontend/src/brand-sendalab.css` over the tokens of `styles.css`, and into `memorysmithapp-infra/branding/`. Never redraw the symbol: its files come from the design system's generator, and a colour is one of its tokens.
 
 ## 2. Reading map
 

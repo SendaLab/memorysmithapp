@@ -56,7 +56,7 @@ export class SmtpMailer {
     this.transport ??= createTransport(await transportOptions(this.setting));
     try {
       await this.transport.sendMail({
-        from: `MemorySmith <${this.setting.sender}>`,
+        from: `Senda Context Memory <${this.setting.sender}>`,
         to: mail.to,
         subject: mail.subject,
         ...(mail.html ? { html: mail.html } : {}),
