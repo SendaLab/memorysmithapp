@@ -29,7 +29,7 @@ export const PRODUCTION_DEFAULT: Deployment = {
 export function environmentNotice(deployment: Deployment): string | null {
   if (isProduction(deployment)) return null;
   return (
-    `This is the ${deployment.environment} environment of MemorySmith, running ` +
+    `This is the ${deployment.environment} environment of Senda Context Memory, running ` +
     `${deployment.version}. What is written here is disposable: the environment is ` +
     'rebuilt and its notebooks go with it, so do not bring into it anything that has to be kept.'
   );

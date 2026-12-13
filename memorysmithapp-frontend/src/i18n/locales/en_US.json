@@ -9,9 +9,9 @@
     "tags": "tags"
   },
   "app": {
-    "title": "MemorySmith",
+    "title": "Senda Context Memory",
     "tagline": "Structured knowledge we build and keep with the AI assistants we already use every day.",
-    "version": "MemorySmith.app {{version}}"
+    "version": "Senda Context Memory {{version}}"
   },
   "auth": {
     "menu": "Account menu",
@@ -34,7 +34,7 @@
     "handingOver": "Taking you to the sign-in page...",
     "handoverFailed": "The sign-in did not complete. Try again.",
     "sessionExpired": "Your session expired and was ended here. Signing in again picks up exactly where you left off: nothing was lost.",
-    "signedOut": "You signed out of MemorySmith. Your organization's account may still be signed in on this browser, and then signing in again asks for no password.",
+    "signedOut": "You signed out of Senda Context Memory. Your organization's account may still be signed in on this browser, and then signing in again asks for no password.",
     "noneSubscription": "This account reaches no subscription yet. A subscription is what holds your notebooks, and it is granted by hand while there is no automatic billing.",
     "pendingSubscription": "Your subscription is waiting for approval. Approval is manual at this stage, and the product opens as soon as it is granted.",
     "blockedSubscription": "This subscription is not active at the moment. Nothing was lost: the data stays exactly where it is and becomes reachable again once access is restored."
@@ -147,7 +147,7 @@
     "community": {
       "own": {
         "label": "Your model, published by you",
-        "explain": "You published this model in the community: every person signed in to MemorySmith.app reads it and creates notebooks from it."
+        "explain": "You published this model in the community: every person signed in to Senda Context Memory reads it and creates notebooks from it."
       },
       "community": {
         "label": "Published in the community by {{owner}}",
@@ -1042,18 +1042,18 @@
     "platformInterface": "from the interface"
   },
   "about": {
-    "title": "About MemorySmith.app",
-    "heading": "About <brand>MemorySmith<suffix>.app</suffix></brand>",
+    "title": "About Senda Context Memory",
+    "heading": "About <brand>senda<suffix> context memory</suffix></brand>",
     "lead": "Structured knowledge we build and keep side by side with our AI assistants, always readable by us and by them.",
     "what": {
       "heading": "What this is",
-      "body": "MemorySmith is where you and your AI agents build knowledge together. A notebook holds folders, a folder holds notes in Markdown, and the same notes are read and written from both sides: by you, in this interface, and by an agent, through the connector. Nothing is locked in here: every note stays plain text and keeps its whole history, and every notebook can be exported in full at any time.",
-      "guidance": "What makes a notebook here different is that it says how it wants to be written. Its Guidance states what the notebook is for and how to write in it; each folder carries a description and a Template. An assistant reads both before writing a single line, and MemorySmith refuses a write made without them, which is how a notebook stays coherent after a hundred notes instead of drifting into a folder of loose files."
+      "body": "Senda Context Memory is where you and your AI agents build knowledge together. A notebook holds folders, a folder holds notes in Markdown, and the same notes are read and written from both sides: by you, in this interface, and by an agent, through the connector. Nothing is locked in here: every note stays plain text and keeps its whole history, and every notebook can be exported in full at any time.",
+      "guidance": "What makes a notebook here different is that it says how it wants to be written. Its Guidance states what the notebook is for and how to write in it; each folder carries a description and a Template. An assistant reads both before writing a single line, and Senda Context Memory refuses a write made without them, which is how a notebook stays coherent after a hundred notes instead of drifting into a folder of loose files."
     },
     "levers": {
       "heading": "How an assistant works in a notebook",
-      "body": "An assistant writes in your notebooks under two levers: one MemorySmith holds, and one you write.",
-      "sessions": "<b>Work sessions</b> are the lever MemorySmith holds. An assistant writes only inside a session, which it opens with its intent: the kind of work it is going to do, and in which notebooks. Each kind of work allows its own operations, and an operation runs only once the assistant has read what it depends on: the method of the task, the notebook’s context, the Template of the folder it writes in. A write outside the plan, or before its reads, is refused, and nothing is written. Reading needs no session.",
+      "body": "An assistant writes in your notebooks under two levers: one Senda Context Memory holds, and one you write.",
+      "sessions": "<b>Work sessions</b> are the lever Senda Context Memory holds. An assistant writes only inside a session, which it opens with its intent: the kind of work it is going to do, and in which notebooks. Each kind of work allows its own operations, and an operation runs only once the assistant has read what it depends on: the method of the task, the notebook’s context, the Template of the folder it writes in. A write outside the plan, or before its reads, is refused, and nothing is written. Reading needs no session.",
       "closing": "A session ends with its result and the steps left pending; one left open two hours without a call is recorded as abandoned. The <b>Work sessions</b> tab of a notebook’s overview shows each one: its intents, the steps done and pending, what it ran and how it ended.",
       "profiles": "<b>Agent profiles</b> are the lever you write. A notebook may declare the roles an assistant takes in it, such as Smith, a financial auditor, or Alfred, who keeps the folders in order, each with its role, what it knows, how it behaves and where it stops. The Guidance holds for every profile, and a profile adds what belongs to its role. A session works as a profile: the only one is taken on its own, and with several the assistant names one. What it writes says so, beside the person who connected it: Claude as Smith.",
       "taught": "A profile is taught, not enforced: the assistant receives its definition when the session opens, and what the session allows is still its plan."
@@ -1120,30 +1120,30 @@
     },
     "connector": {
       "heading": "Connecting your AI assistant",
-      "body": "This is the part worth doing today. MemorySmith answers AI tools through a remote MCP server, so an assistant does not merely read your notebooks: it writes in them, obeying the Guidance of the notebook and the Template of each folder. The address of this environment is:",
+      "body": "This is the part worth doing today. Senda Context Memory answers AI tools through a remote MCP server, so an assistant does not merely read your notebooks: it writes in them, obeying the Guidance of the notebook and the Template of each folder. The address of this environment is:",
       "claude": {
         "heading": "In Claude",
         "one": "In the side menu, open <b>Plugins</b>.",
         "two": "Click <b>Add</b> and choose <b>Add custom connector</b>.",
-        "three": "Under <b>Name</b>, write <b>MemorySmith.app</b>; under <b>MCP server URL</b>, paste the address above; click <b>Continue</b>.",
-        "four": "Claude opens the MemorySmith sign-in page (if it does not, click <b>Connect</b> on the connector); sign in with this same account and authorise it.",
-        "five": "In a conversation, click <b>+</b> and then <b>Plugins</b>, check that MemorySmith.app is switched on, and ask for your notebooks."
+        "three": "Under <b>Name</b>, write <b>Senda Context Memory</b>; under <b>MCP server URL</b>, paste the address above; click <b>Continue</b>.",
+        "four": "Claude opens the Senda Context Memory sign-in page (if it does not, click <b>Connect</b> on the connector); sign in with this same account and authorise it.",
+        "five": "In a conversation, click <b>+</b> and then <b>Plugins</b>, check that Senda Context Memory is switched on, and ask for your notebooks."
       },
       "chatgpt": {
         "heading": "In ChatGPT",
         "one": "In the browser, not the phone or tablet app, which does not show these options: in the side menu, open <b>Plugins</b>.",
         "two": "Click <b>Add</b>, at the top right, and choose <b>Add custom MCP server</b>.",
-        "three": "Under <b>Name</b>, write <b>MemorySmith.app</b>; under <b>Connection</b>, keep <b>Server URL</b> and paste the address above; keep <b>Authentication</b> on <b>OAuth</b>.",
+        "three": "Under <b>Name</b>, write <b>Senda Context Memory</b>; under <b>Connection</b>, keep <b>Server URL</b> and paste the address above; keep <b>Authentication</b> on <b>OAuth</b>.",
         "four": "Tick <b>I understand and want to continue</b> and click <b>Create as a plugin</b>; the warning is the same for any server outside the catalogue. Sign in with this same account and authorise it.",
-        "five": "In a conversation, click the <b>+</b>, pick <b>MemorySmith.app</b> among the plugins and ask for your notebooks."
+        "five": "In a conversation, click the <b>+</b>, pick <b>Senda Context Memory</b> among the plugins and ask for your notebooks."
       },
       "grok": {
         "heading": "In Grok",
         "one": "Open the menu of your account and then <b>Settings</b>, and choose <b>Connect Apps</b>.",
         "two": "Click the <b>Custom</b> filter and then <b>Add a custom connector</b>.",
-        "three": "In <b>Add MCP Server</b>, under <b>Name</b>, write <b>MemorySmith.app</b>; under <b>Server URL</b>, paste the address above; click <b>Add MCP</b>.",
-        "four": "Grok opens the MemorySmith sign-in page in a window of its own; sign in with this same account and authorise it. The connector then reads <b>Connected</b>.",
-        "five": "In a conversation, click the <b>+</b>, then <b>Connectors</b> and <b>MemorySmith.app</b>, which joins your message, and ask for your notebooks."
+        "three": "In <b>Add MCP Server</b>, under <b>Name</b>, write <b>Senda Context Memory</b>; under <b>Server URL</b>, paste the address above; click <b>Add MCP</b>.",
+        "four": "Grok opens the Senda Context Memory sign-in page in a window of its own; sign in with this same account and authorise it. The connector then reads <b>Connected</b>.",
+        "five": "In a conversation, click the <b>+</b>, then <b>Connectors</b> and <b>Senda Context Memory</b>, which joins your message, and ask for your notebooks."
       },
       "muse": {
         "heading": "In Muse",
@@ -1152,14 +1152,14 @@
         "three": "Click <b>Continue</b>, sign in with this same account and authorise it.",
         "four": "Once the connection is authorised, ask Muse for your notebooks.",
         "clientId": "Client ID",
-        "prompt": "I want to connect MemorySmith to Muse through MCP.\n\nThe MCP server is remote, at {{endpoint}}"
+        "prompt": "I want to connect Senda Context Memory to Muse through MCP.\n\nThe MCP server is remote, at {{endpoint}}"
       },
       "sameAccount": "Whichever tool you use, sign in with the same account you are reading this with: the assistant reaches exactly the notebooks you reach, with exactly your permissions, and every change it makes is recorded under your name."
     },
     "agent": {
       "heading": "What to ask it first",
       "body": "You do not have to build anything here by hand. Ask the assistant, in your own words:",
-      "one": "“Create a notebook in MemorySmith for my reading notes, with the folders that make sense, and write its Guidance.”",
+      "one": "“Create a notebook in Senda Context Memory for my reading notes, with the folders that make sense, and write its Guidance.”",
       "two": "“Read my notebook and tell me what is missing from it.”",
       "three": "“Write a note about what we just discussed, in the right folder.”",
       "four": "“In my finance notebook, create the agent profile Smith, a financial auditor who reads the month’s entries and writes an opinion on each month.”",
@@ -1169,15 +1169,15 @@
       "heading": "Files through your assistant",
       "body": "An assistant keeps a photo, a PDF or a recording whole, at the size it arrived, by sending the parts of the file straight to the address below. For that, the app it runs in has to let its code reach that address — and the setting that decides it does not say when it is in the way. Before sending, the assistant checks that it reaches the address, and when it cannot, it tells you so instead of trying.",
       "back": "And it gives back a file the notebook keeps: ask for the photo, the PDF or the recording, and it reads the content of a file of up to 4 MB and hands you a link that downloads the file under its own name, valid for an hour, whatever its size.",
-      "check": "MemorySmith keeps exactly what the assistant sends. To be sure a kept file is the one you have, open the files of the notebook and check it against your original: your browser compares the two without sending yours anywhere.",
+      "check": "Senda Context Memory keeps exactly what the assistant sends. To be sure a kept file is the one you have, open the files of the notebook and check it against your original: your browser compares the two without sending yours anywhere.",
       "editor": "When the assistant cannot reach the address, or to attach something yourself, open the note, click <b>Edit</b> at its top right and then the paperclip of the toolbar, which attaches a file from the computer, one the notebook already keeps or an image at a web address; or paste or drag the file onto the note.",
       "claude": {
-        "one": "After an update of MemorySmith, open <b>Plugins</b>, then <b>Your plugins</b> and <b>Show all</b>, and in the <b>⋯</b> of <b>MemorySmith.app</b> choose <b>Refresh tools list</b>: that is how new tools reach Claude.",
-        "two": "In <b>Settings</b>, then <b>Capabilities</b>, turn on <b>Create and edit files</b> and <b>Use the internet while making files</b>. Under <b>Allowed websites</b>, click <b>Manage</b>: with <b>Any website</b> nothing else is needed; with <b>Standard download sites only</b>, add <b>*.memorysmith.app</b>, or the address above is out of reach.",
+        "one": "After an update of Senda Context Memory, open <b>Plugins</b>, then <b>Your plugins</b> and <b>Show all</b>, and in the <b>⋯</b> of <b>Senda Context Memory</b> choose <b>Refresh tools list</b>: that is how new tools reach Claude.",
+        "two": "In <b>Settings</b>, then <b>Capabilities</b>, turn on <b>Create and edit files</b> and <b>Use the internet while making files</b>. Under <b>Allowed websites</b>, click <b>Manage</b>: with <b>Any website</b> nothing else is needed; with <b>Standard download sites only</b>, add <b>*.scm.sendalab.com.br</b>, or the address above is out of reach.",
         "three": "These changes reach <b>new conversations</b>: start one, attach the file and ask for it to be kept. An upload left halfway is resumed there, without starting over."
       },
       "chatgpt": {
-        "one": "After an update of MemorySmith, open <b>Settings</b>, then <b>Plugins</b> and <b>MemorySmith.app</b>, and under <b>Manage app</b> click <b>Refresh tools</b>, so the new tools appear.",
+        "one": "After an update of Senda Context Memory, open <b>Settings</b>, then <b>Plugins</b> and <b>Senda Context Memory</b>, and under <b>Manage app</b> click <b>Refresh tools</b>, so the new tools appear.",
         "two": "In <b>Settings</b>, then <b>Data controls</b>, turn on <b>Work network access</b>. With it off, the assistant's code cannot reach the address above, and the <b>Website permissions</b> of <b>Cloud computer</b> do not change that.",
         "three": "These changes reach <b>new conversations</b>: start one, attach the file and ask for it to be kept. An upload left halfway is resumed there, without starting over."
       },
@@ -1190,10 +1190,10 @@
     },
     "install": {
       "heading": "On a phone or tablet",
-      "body": "MemorySmith can sit on the home screen as an app, which opens straight away, with no browser bar.",
-      "android": "On Android, open memorysmith.app in Chrome, tap the ⋮ menu and choose “Install app”. The app uses Chrome’s sign-in and opens the MemorySmith links you tap in other apps.",
+      "body": "Senda Context Memory can sit on the home screen as an app, which opens straight away, with no browser bar.",
+      "android": "On Android, open scm.sendalab.com.br in Chrome, tap the ⋮ menu and choose “Install app”. The app uses Chrome’s sign-in and opens the Senda Context Memory links you tap in other apps.",
       "iphone": "On iPhone and iPad, open it in Safari, tap Share and choose “Add to Home Screen”.",
-      "session": "Each browser keeps its own sign-in. An icon made from another browser, such as Samsung Internet, opens there and asks you to sign in again. Install it from the browser you sign in to MemorySmith with."
+      "session": "Each browser keeps its own sign-in. An icon made from another browser, such as Samsung Internet, opens there and asks you to sign in again. Install it from the browser you sign in to Senda Context Memory with."
     }
   },
   "profile": {
@@ -1361,7 +1361,7 @@
       "access": "Access",
       "share": "Share",
       "sharing": "Sharing…",
-      "sent": "Done. If {{email}} has a MemorySmith subscription, the notebook is waiting for their answer.",
+      "sent": "Done. If {{email}} has a Senda Context Memory subscription, the notebook is waiting for their answer.",
       "people": "Shared with",
       "nobody": "Not shared with anybody yet.",
       "revoke": "Revoke",
@@ -1636,7 +1636,7 @@
     "referenceExample": "name",
     "sharedBy": "Shared with you by {{owner}}. You read this model as it stands, and its history, and create notebooks from it; the notebook it is stays with its owner.",
     "community": "Community",
-    "publishHint": "Publishing shows the model as it stands, and the history of its changes without who made them, to every person signed in to MemorySmith.app, by the name of your account and never your e-mail; whoever reads it creates notebooks from it. You withdraw it at any time.",
+    "publishHint": "Publishing shows the model as it stands, and the history of its changes without who made them, to every person signed in to Senda Context Memory, by the name of your account and never your e-mail; whoever reads it creates notebooks from it. You withdraw it at any time.",
     "publishLicence": "Every distribution of a model is under CC0 1.0: anybody may reuse and republish it freely, the community included.",
     "publish": "Publish to the community",
     "publishNeedsName": "Write your name in your profile first: the catalog shows it, never your e-mail.",

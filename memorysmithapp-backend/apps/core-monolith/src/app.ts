@@ -200,7 +200,7 @@ function accountRefusal(method: string, path: string): DomainError | null {
   if (READ_METHODS.has(method)) return null;
   return DomainError.preconditionFailed(
     'This changes the account, which an agent never does, whatever its Work session: the ' +
-      'person makes it in MemorySmith. Nothing was done.',
+      'person makes it in Senda Context Memory. Nothing was done.',
     { reason: 'account' },
   );
 }

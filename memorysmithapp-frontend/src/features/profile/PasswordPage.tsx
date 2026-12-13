@@ -184,7 +184,7 @@ function PasswordScreen({ heading, children }: { heading: string; children: Reac
   return (
     <main className="password-screen">
       <article className="password-card">
-        <img className="password-logo" src="/lockup-light.svg" alt="MemorySmith.app" />
+        <img className="password-logo" src="/lockup-light.svg" alt="Senda Context Memory" />
         <h1 className="password-heading">{heading}</h1>
         {children}
       </article>

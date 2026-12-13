@@ -9,9 +9,9 @@
     "tags": "tags"
   },
   "app": {
-    "title": "MemorySmith",
+    "title": "Senda Context Memory",
     "tagline": "Conhecimento estruturado, que construímos e mantemos com os assistentes de IA que já usamos no dia a dia.",
-    "version": "MemorySmith.app {{version}}"
+    "version": "Senda Context Memory {{version}}"
   },
   "auth": {
     "menu": "Menu da conta",
@@ -34,7 +34,7 @@
     "handingOver": "Levando você à página de entrada...",
     "handoverFailed": "A entrada não foi concluída. Tente de novo.",
     "sessionExpired": "Sua sessão expirou e foi encerrada aqui. Entrar de novo retoma exatamente de onde você parou: nada foi perdido.",
-    "signedOut": "Você saiu do MemorySmith. A sua conta da organização pode continuar conectada neste navegador e, nesse caso, entrar de novo não pede senha.",
+    "signedOut": "Você saiu do Senda Context Memory. A sua conta da organização pode continuar conectada neste navegador e, nesse caso, entrar de novo não pede senha.",
     "noneSubscription": "Esta conta ainda não alcança nenhuma assinatura. A assinatura é o que guarda os seus cadernos, e enquanto não há cobrança automática ela é liberada à mão.",
     "pendingSubscription": "Sua assinatura está aguardando autorização. A liberação é manual nesta fase, e o produto abre assim que ela for aprovada.",
     "blockedSubscription": "Esta assinatura não está ativa no momento. Nada foi perdido: os dados continuam exatamente onde estão e voltam a ser alcançáveis assim que o acesso for restabelecido."
@@ -147,7 +147,7 @@
     "community": {
       "own": {
         "label": "Seu modelo, publicado por você",
-        "explain": "Você publicou este modelo na comunidade: toda pessoa que entra no MemorySmith.app o lê e cria cadernos a partir dele."
+        "explain": "Você publicou este modelo na comunidade: toda pessoa que entra no Senda Context Memory o lê e cria cadernos a partir dele."
       },
       "community": {
         "label": "Publicado na comunidade por {{owner}}",
@@ -780,7 +780,7 @@
       "no": "Não"
     },
     "carry": {
-      "published": "Estas tabelas vão com as linhas, que toda pessoa que entra no MemorySmith.app vai ler: {{tables}}."
+      "published": "Estas tabelas vão com as linhas, que toda pessoa que entra no Senda Context Memory vai ler: {{tables}}."
     },
     "shownBy_one": "Aparece em {{count}} nota",
     "shownBy_other": "Aparece em {{count}} notas",
@@ -1045,18 +1045,18 @@
     "platformInterface": "pela interface"
   },
   "about": {
-    "title": "Sobre o MemorySmith.app",
-    "heading": "Sobre o <brand>MemorySmith<suffix>.app</suffix></brand>",
+    "title": "Sobre o Senda Context Memory",
+    "heading": "Sobre o <brand>senda<suffix> context memory</suffix></brand>",
     "lead": "Conhecimento estruturado, que construímos e mantemos lado a lado com nossos assistentes de IA, sempre legível por nós e por eles.",
     "what": {
       "heading": "O que é isto",
-      "body": "O MemorySmith é onde você e seus agentes de IA constroem conhecimento juntos. Um caderno tem pastas, uma pasta tem notas em Markdown, e as mesmas notas são lidas e escritas pelos dois lados: por você, nesta interface, e pelo agente, pelo conector. Nada fica preso aqui dentro: cada nota continua sendo texto puro e guarda todo o seu histórico, e cada caderno pode ser exportado por inteiro a qualquer momento.",
-      "guidance": "O que torna um caderno daqui diferente é que ele diz como quer ser escrito. A Orientação declara para que o caderno serve e como escrever nele; cada pasta carrega uma descrição e um Modelo de nota. Um assistente lê os dois antes de escrever a primeira linha, e o MemorySmith recusa a escrita feita sem eles, e é isso que mantém um caderno coerente depois de cem notas, em vez de virar uma pasta de arquivos soltos."
+      "body": "O Senda Context Memory é onde você e seus agentes de IA constroem conhecimento juntos. Um caderno tem pastas, uma pasta tem notas em Markdown, e as mesmas notas são lidas e escritas pelos dois lados: por você, nesta interface, e pelo agente, pelo conector. Nada fica preso aqui dentro: cada nota continua sendo texto puro e guarda todo o seu histórico, e cada caderno pode ser exportado por inteiro a qualquer momento.",
+      "guidance": "O que torna um caderno daqui diferente é que ele diz como quer ser escrito. A Orientação declara para que o caderno serve e como escrever nele; cada pasta carrega uma descrição e um Modelo de nota. Um assistente lê os dois antes de escrever a primeira linha, e o Senda Context Memory recusa a escrita feita sem eles, e é isso que mantém um caderno coerente depois de cem notas, em vez de virar uma pasta de arquivos soltos."
     },
     "levers": {
       "heading": "Como um assistente trabalha num caderno",
-      "body": "Um assistente escreve nos seus cadernos sob duas alavancas: uma que o MemorySmith segura e outra que você escreve.",
-      "sessions": "As <b>sessões de trabalho</b> são a alavanca que o MemorySmith segura. Um assistente só escreve dentro de uma sessão, que ele abre com a sua intenção: o tipo de trabalho que vai fazer, e em quais cadernos. Cada tipo de trabalho libera as suas operações, e uma operação só roda depois que o assistente leu aquilo de que ela depende: o método da tarefa, o contexto do caderno, o Modelo de nota da pasta em que escreve. Uma escrita fora do plano, ou antes das suas leituras, é recusada, e nada é gravado. Ler não precisa de sessão.",
+      "body": "Um assistente escreve nos seus cadernos sob duas alavancas: uma que o Senda Context Memory segura e outra que você escreve.",
+      "sessions": "As <b>sessões de trabalho</b> são a alavanca que o Senda Context Memory segura. Um assistente só escreve dentro de uma sessão, que ele abre com a sua intenção: o tipo de trabalho que vai fazer, e em quais cadernos. Cada tipo de trabalho libera as suas operações, e uma operação só roda depois que o assistente leu aquilo de que ela depende: o método da tarefa, o contexto do caderno, o Modelo de nota da pasta em que escreve. Uma escrita fora do plano, ou antes das suas leituras, é recusada, e nada é gravado. Ler não precisa de sessão.",
       "closing": "Uma sessão termina com o seu resultado e os passos que ficaram pendentes; a que fica aberta duas horas sem nenhuma chamada é registrada como abandonada. A aba <b>Sessões de trabalho</b> da visão geral do caderno mostra cada uma: as intenções, os passos feitos e pendentes, o que executou e como terminou.",
       "profiles": "Os <b>perfis de agente</b> são a alavanca que você escreve. Um caderno pode declarar os papéis que um assistente assume nele, como Smith, um auditor financeiro, ou Alfred, que mantém as pastas em ordem, cada um com o seu papel, o que conhece, como se comporta e onde para. A Orientação vale para todos os perfis, e um perfil acrescenta o que é do seu papel. Uma sessão trabalha como um perfil: o único é assumido sozinho e, havendo vários, o assistente escolhe um. O que ele escreve diz isso, ao lado da pessoa que o conectou: Claude como Smith.",
       "taught": "Um perfil é ensinado, não imposto: o assistente recebe a definição quando a sessão abre, e o que a sessão permite continua sendo o seu plano."
@@ -1123,30 +1123,30 @@
     },
     "connector": {
       "heading": "Conectando seu assistente de IA",
-      "body": "Esta é a parte que vale fazer hoje. O MemorySmith responde a ferramentas de IA por um servidor MCP remoto, então o assistente não apenas lê seus cadernos: ele escreve neles, obedecendo à Orientação do caderno e ao Modelo de nota de cada pasta. O endereço deste ambiente é:",
+      "body": "Esta é a parte que vale fazer hoje. O Senda Context Memory responde a ferramentas de IA por um servidor MCP remoto, então o assistente não apenas lê seus cadernos: ele escreve neles, obedecendo à Orientação do caderno e ao Modelo de nota de cada pasta. O endereço deste ambiente é:",
       "claude": {
         "heading": "No Claude",
         "one": "No menu lateral, abra <b>Plugins</b>.",
         "two": "Clique em <b>Adicionar</b> e escolha <b>Adicionar conector personalizado</b>.",
-        "three": "Em <b>Nome</b>, escreva <b>MemorySmith.app</b>; em <b>URL do servidor MCP</b>, cole o endereço acima; clique em <b>Continuar</b>.",
-        "four": "O Claude abre a tela de login do MemorySmith (se não abrir, clique em <b>Conectar</b> no conector); entre com esta mesma conta e autorize.",
-        "five": "Numa conversa, clique em <b>+</b> e depois em <b>Plugins</b>, confira que o MemorySmith.app está ligado e peça seus cadernos."
+        "three": "Em <b>Nome</b>, escreva <b>Senda Context Memory</b>; em <b>URL do servidor MCP</b>, cole o endereço acima; clique em <b>Continuar</b>.",
+        "four": "O Claude abre a tela de login do Senda Context Memory (se não abrir, clique em <b>Conectar</b> no conector); entre com esta mesma conta e autorize.",
+        "five": "Numa conversa, clique em <b>+</b> e depois em <b>Plugins</b>, confira que o Senda Context Memory está ligado e peça seus cadernos."
       },
       "chatgpt": {
         "heading": "No ChatGPT",
         "one": "Pelo navegador, e não pelo app de celular ou tablet, que não mostra estas opções: no menu lateral, abra <b>Plugins</b>.",
         "two": "Clique em <b>Adicionar</b>, no canto superior direito, e escolha <b>Adicionar servidor MCP personalizado</b>.",
-        "three": "Em <b>Nome</b>, escreva <b>MemorySmith.app</b>; em <b>Conexão</b>, deixe <b>URL do servidor</b> e cole o endereço acima; deixe <b>Autenticação</b> em <b>OAuth</b>.",
+        "three": "Em <b>Nome</b>, escreva <b>Senda Context Memory</b>; em <b>Conexão</b>, deixe <b>URL do servidor</b> e cole o endereço acima; deixe <b>Autenticação</b> em <b>OAuth</b>.",
         "four": "Marque <b>Entendo e quero continuar</b> e clique em <b>Criar como plugin</b>; o aviso é o mesmo para qualquer servidor fora do catálogo. Entre com esta mesma conta e autorize.",
-        "five": "Numa conversa, clique no <b>+</b>, escolha <b>MemorySmith.app</b> entre os plugins e peça seus cadernos."
+        "five": "Numa conversa, clique no <b>+</b>, escolha <b>Senda Context Memory</b> entre os plugins e peça seus cadernos."
       },
       "grok": {
         "heading": "No Grok",
         "one": "Abra o menu da sua conta e depois <b>Configurações</b>, e escolha <b>Connect Apps</b>.",
         "two": "Clique no filtro <b>Custom</b> e depois em <b>Add a custom connector</b>.",
-        "three": "Em <b>Adicionar servidor MCP</b>, em <b>Nome</b>, escreva <b>MemorySmith.app</b>; em <b>URL do servidor</b>, cole o endereço acima; clique em <b>Adicionar MCP</b>.",
-        "four": "O Grok abre a tela de login do MemorySmith numa janela própria; entre com esta mesma conta e autorize. O conector passa a mostrar <b>Connected</b>.",
-        "five": "Numa conversa, clique no <b>+</b>, depois em <b>Conectores</b> e em <b>MemorySmith.app</b>, que entra na sua mensagem, e peça seus cadernos."
+        "three": "Em <b>Adicionar servidor MCP</b>, em <b>Nome</b>, escreva <b>Senda Context Memory</b>; em <b>URL do servidor</b>, cole o endereço acima; clique em <b>Adicionar MCP</b>.",
+        "four": "O Grok abre a tela de login do Senda Context Memory numa janela própria; entre com esta mesma conta e autorize. O conector passa a mostrar <b>Connected</b>.",
+        "five": "Numa conversa, clique no <b>+</b>, depois em <b>Conectores</b> e em <b>Senda Context Memory</b>, que entra na sua mensagem, e peça seus cadernos."
       },
       "muse": {
         "heading": "No Muse",
@@ -1155,14 +1155,14 @@
         "three": "Clique em <b>Continuar</b>, entre com esta mesma conta e autorize.",
         "four": "Com a conexão autorizada, peça ao Muse seus cadernos.",
         "clientId": "Client ID",
-        "prompt": "Quero conectar o MemorySmith ao Muse via MCP.\n\nO servidor MCP é remoto, em {{endpoint}}"
+        "prompt": "Quero conectar o Senda Context Memory ao Muse via MCP.\n\nO servidor MCP é remoto, em {{endpoint}}"
       },
       "sameAccount": "Seja qual for a ferramenta, entre com a mesma conta com que você está lendo isto: o assistente alcança exatamente os cadernos que você alcança, com exatamente as suas permissões, e cada mudança que ele faz fica registrada no seu nome."
     },
     "agent": {
       "heading": "O que pedir primeiro",
       "body": "Você não precisa construir nada aqui à mão. Peça ao assistente, com as suas palavras:",
-      "one": "“Crie um caderno no MemorySmith para minhas notas de leitura, com as pastas que fizerem sentido, e escreva a Orientação dele.”",
+      "one": "“Crie um caderno no Senda Context Memory para minhas notas de leitura, com as pastas que fizerem sentido, e escreva a Orientação dele.”",
       "two": "“Leia meu caderno e me diga o que está faltando nele.”",
       "three": "“Escreva uma nota sobre o que acabamos de conversar, na pasta certa.”",
       "four": "“No meu caderno de finanças, crie o perfil de agente Smith, um auditor financeiro que lê os lançamentos do mês e escreve um parecer sobre cada mês.”",
@@ -1172,15 +1172,15 @@
       "heading": "Arquivos pelo assistente",
       "body": "Um assistente guarda uma foto, um PDF ou uma gravação inteiros, no tamanho em que chegaram, enviando as partes do arquivo direto para o endereço abaixo. Para isso, o aplicativo em que ele roda precisa deixar o código dele alcançar esse endereço, e a configuração que decide isso não avisa quando está no caminho. Antes de enviar, o assistente confere se alcança o endereço e, quando não alcança, diz isso a você em vez de tentar.",
       "back": "E ele devolve um arquivo que o caderno guarda: peça a foto, o PDF ou a gravação, e ele lê o conteúdo de um arquivo de até 4 MB e entrega a você um link que baixa o arquivo com o próprio nome, válido por uma hora, de qualquer tamanho.",
-      "check": "O MemorySmith guarda exatamente o que o assistente envia. Para ter certeza de que um arquivo guardado é o que você tem, abra os arquivos do caderno e confira-o com o seu original: o navegador compara os dois sem enviar o seu para lugar nenhum.",
+      "check": "O Senda Context Memory guarda exatamente o que o assistente envia. Para ter certeza de que um arquivo guardado é o que você tem, abra os arquivos do caderno e confira-o com o seu original: o navegador compara os dois sem enviar o seu para lugar nenhum.",
       "editor": "Quando o assistente não alcança o endereço, ou para anexar algo por conta própria, abra a nota, clique em <b>Editar</b> no canto superior direito dela e depois no clipe da barra de ferramentas, que anexa um arquivo do computador, um que o caderno já guarda ou uma imagem de um endereço da web; ou cole ou arraste o arquivo sobre a nota.",
       "claude": {
-        "one": "Depois de uma atualização do MemorySmith, abra <b>Plugins</b>, depois <b>Seus plugins</b> e <b>Mostrar tudo</b>, e no <b>⋯</b> do <b>MemorySmith.app</b> escolha <b>Atualizar lista de ferramentas</b>: é assim que as ferramentas novas aparecem para o Claude.",
-        "two": "Em <b>Configurações</b>, depois <b>Recursos</b>, na seção <b>Execução de código e criação de arquivos</b>, ligue <b>Executar código na nuvem</b> e <b>Permitir acesso de rede externo</b>. Na <b>Lista de domínios permitidos</b>, com <b>Todos os domínios</b> não é preciso mais nada; com <b>Só gerenciadores de pacotes</b>, acrescente <b>*.memorysmith.app</b>, ou o endereço acima fica fora de alcance.",
+        "one": "Depois de uma atualização do Senda Context Memory, abra <b>Plugins</b>, depois <b>Seus plugins</b> e <b>Mostrar tudo</b>, e no <b>⋯</b> do <b>Senda Context Memory</b> escolha <b>Atualizar lista de ferramentas</b>: é assim que as ferramentas novas aparecem para o Claude.",
+        "two": "Em <b>Configurações</b>, depois <b>Recursos</b>, na seção <b>Execução de código e criação de arquivos</b>, ligue <b>Executar código na nuvem</b> e <b>Permitir acesso de rede externo</b>. Na <b>Lista de domínios permitidos</b>, com <b>Todos os domínios</b> não é preciso mais nada; com <b>Só gerenciadores de pacotes</b>, acrescente <b>*.scm.sendalab.com.br</b>, ou o endereço acima fica fora de alcance.",
         "three": "Essas mudanças valem para <b>conversas novas</b>: comece uma, anexe o arquivo e peça para guardá-lo. Um envio que ficou pela metade é retomado ali, sem começar de novo."
       },
       "chatgpt": {
-        "one": "Depois de uma atualização do MemorySmith, abra <b>Configurações</b>, depois <b>Plugins</b> e <b>MemorySmith.app</b>, e em <b>Gerenciar aplicativo</b> clique em <b>Atualizar ferramentas</b>, para as ferramentas novas aparecerem.",
+        "one": "Depois de uma atualização do Senda Context Memory, abra <b>Configurações</b>, depois <b>Plugins</b> e <b>Senda Context Memory</b>, e em <b>Gerenciar aplicativo</b> clique em <b>Atualizar ferramentas</b>, para as ferramentas novas aparecerem.",
         "two": "Em <b>Configurações</b>, depois <b>Controles de dados</b>, ligue <b>Acesso do Work à rede</b>. Com ele desligado, o código do assistente não alcança o endereço acima, e as <b>Permissões do site</b> de <b>Computador na nuvem</b> não mudam isso.",
         "three": "Essas mudanças valem para <b>conversas novas</b>: comece uma, anexe o arquivo e peça para guardá-lo. Um envio que ficou pela metade é retomado ali, sem começar de novo."
       },
@@ -1193,10 +1193,10 @@
     },
     "install": {
       "heading": "No celular e no tablet",
-      "body": "O MemorySmith pode ficar na tela inicial como um app, que abre direto, sem a barra do navegador.",
-      "android": "No Android, abra memorysmith.app no Chrome, toque no menu ⋮ e escolha “Instalar app”. O app usa o mesmo login do Chrome e abre os links do MemorySmith que você tocar em outros apps.",
+      "body": "O Senda Context Memory pode ficar na tela inicial como um app, que abre direto, sem a barra do navegador.",
+      "android": "No Android, abra scm.sendalab.com.br no Chrome, toque no menu ⋮ e escolha “Instalar app”. O app usa o mesmo login do Chrome e abre os links do Senda Context Memory que você tocar em outros apps.",
       "iphone": "No iPhone e no iPad, abra no Safari, toque em Compartilhar e escolha “Adicionar à Tela de Início”.",
-      "session": "Cada navegador guarda o seu próprio login. Um ícone criado por outro navegador, como o Samsung Internet, abre nele e pede para entrar de novo. Instale pelo navegador que você usa para entrar no MemorySmith."
+      "session": "Cada navegador guarda o seu próprio login. Um ícone criado por outro navegador, como o Samsung Internet, abre nele e pede para entrar de novo. Instale pelo navegador que você usa para entrar no Senda Context Memory."
     }
   },
   "profile": {
@@ -1364,7 +1364,7 @@
       "access": "Acesso",
       "share": "Compartilhar",
       "sharing": "Compartilhando…",
-      "sent": "Pronto. Se {{email}} tem uma assinatura do MemorySmith, o caderno está esperando a resposta dessa pessoa.",
+      "sent": "Pronto. Se {{email}} tem uma assinatura do Senda Context Memory, o caderno está esperando a resposta dessa pessoa.",
       "people": "Compartilhado com",
       "nobody": "Ainda não está compartilhado com ninguém.",
       "revoke": "Revogar",
@@ -1639,7 +1639,7 @@
     "referenceExample": "nome",
     "sharedBy": "Compartilhado com você por {{owner}}. Você lê este modelo como está, e o histórico dele, e cria cadernos a partir dele; o caderno que ele é fica com o dono.",
     "community": "Comunidade",
-    "publishHint": "Publicar mostra o modelo como está, e o histórico das mudanças sem dizer quem as fez, a toda pessoa que entra no MemorySmith.app, pelo nome da sua conta e nunca pelo seu e-mail; quem o lê cria cadernos a partir dele. Você o retira quando quiser.",
+    "publishHint": "Publicar mostra o modelo como está, e o histórico das mudanças sem dizer quem as fez, a toda pessoa que entra no Senda Context Memory, pelo nome da sua conta e nunca pelo seu e-mail; quem o lê cria cadernos a partir dele. Você o retira quando quiser.",
     "publishLicence": "Toda distribuição de um modelo é sob CC0 1.0: qualquer pessoa pode reutilizá-lo e republicá-lo livremente, inclusive na comunidade.",
     "publish": "Publicar na comunidade",
     "publishNeedsName": "Escreva seu nome no perfil antes: o catálogo mostra o nome, nunca o e-mail.",

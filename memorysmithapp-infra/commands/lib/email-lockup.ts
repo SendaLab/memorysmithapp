@@ -17,7 +17,7 @@ export const EMAIL_LOCKUP = {
   /** What the PNG was rendered from, written by the renderer. */
   record: 'memorysmithapp-infra/branding/email-lockup.json',
   /** The width a message shows it at, in CSS pixels; it is rendered at twice that. */
-  width: 190,
+  width: 360,
 } as const;
 
 export interface EmailLockupRecord {

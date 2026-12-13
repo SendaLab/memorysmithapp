@@ -60,7 +60,7 @@ export const FORMATTING_USES: Readonly<Record<string, string>> = {
   'task-list': 'What is still to be done, which a person can tick on the page',
   table: 'A comparison, or the same few fields across several items',
   'table-justified':
-    'A table column of long text set justified; anywhere but MemorySmith the whole table reads as text',
+    'A table column of long text set justified; anywhere but Senda Context Memory the whole table reads as text',
   'table-block': 'Rows the notebook keeps in a Table, shown in a note through a query, paged',
   callout: 'A rule, a warning or a decision a reader must not miss',
   'style-block':
@@ -1209,7 +1209,7 @@ and no other route exists. **Open no upload**, and do not try to send the bytes
 in a call. Write the reference \`![[name]]\` where the file belongs, with the
 name the person gave it, and tell the person two things: that their assistant
 needs network access to the upload host, a setting the About page of
-MemorySmith names for each assistant, and that they can attach the file
+Senda Context Memory names for each assistant, and that they can attach the file
 themselves from the note's editor, under that name. The note draws it the
 moment it is kept; \`list_files\` says when it is. A change of that setting
 reaches a new conversation, not the one already open.
@@ -1232,7 +1232,7 @@ files.
 What you hold is **the file you received**: call it that, and not *the
 original*, since you cannot see what the person has. When the person gives a
 size or a SHA-256 of their file, compare before keeping anything, and when they
-differ say so with both values and keep nothing until they choose. MemorySmith
+differ say so with both values and keep nothing until they choose. Senda Context Memory
 keeps exactly what you send, and the person can check a kept file against their
 original on the files of the notebook.
 

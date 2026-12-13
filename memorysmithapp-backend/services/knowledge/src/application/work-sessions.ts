@@ -371,7 +371,7 @@ export class CheckWorkWrite {
     if (tools.length === 0) {
       return err(
         DomainError.preconditionFailed(
-          'No kind of work releases this write, so an agent does not make it through the connector: the person makes it in MemorySmith.',
+          'No kind of work releases this write, so an agent does not make it through the connector: the person makes it in Senda Context Memory.',
           { reason: 'outside-plan', tool: null, notebook },
         ),
       );

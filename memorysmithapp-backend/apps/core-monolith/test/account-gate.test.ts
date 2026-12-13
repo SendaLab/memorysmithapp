@@ -213,7 +213,7 @@ describe('a connector token on the account (#646, RN-AGT-086)', () => {
     });
     expect(profile.status).toBe(412);
     const body = (await profile.json()) as { message: string };
-    expect(body.message).toContain('the person makes it in MemorySmith');
+    expect(body.message).toContain('the person makes it in Senda Context Memory');
 
     // Nothing was written: the share is not there, nor the name.
     const shares = (await (

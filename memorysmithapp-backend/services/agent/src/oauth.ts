@@ -15,7 +15,7 @@ export function protectedResourceMetadata(config: AgentConfig): Record<string, u
     resource: `${config.publicOrigin}/mcp`,
     authorization_servers: [config.publicOrigin],
     bearer_methods_supported: ['header'],
-    resource_name: 'MemorySmith MCP server',
+    resource_name: 'Senda Context Memory MCP server',
   };
 }
 

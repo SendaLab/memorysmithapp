@@ -30,7 +30,9 @@ describe('the brand of a screen outside the shell (#544)', () => {
     const markup = renderToStaticMarkup(<BrandHeading />);
     expect(markup).toContain('src="/symbol.svg"');
     expect(markup).toContain('src="/symbol-dark.svg"');
-    expect(markup).toMatch(/<h1 class="brand-word">MemorySmith<span class="brand-suffix">\.app/);
+    expect(markup).toMatch(
+      /<h1 class="brand-word">senda<span class="brand-suffix"> context memory/,
+    );
   });
 
   it.each([

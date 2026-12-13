@@ -110,7 +110,7 @@ describe('the relay', () => {
 
     await mailer.send({ to: 'ana@acme.example', subject: 'Hi', text: 'Hello' });
     expect(sent.at(-1)).toMatchObject({
-      from: 'MemorySmith <no-reply@acme.example>',
+      from: 'Senda Context Memory <no-reply@acme.example>',
       to: 'ana@acme.example',
     });
 

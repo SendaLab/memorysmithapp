@@ -170,7 +170,7 @@ function files(uploadsOrigin: string | null): string {
     'Anything else, a `403` included, or an error, or no answer, means your sandbox cannot',
     'send there: the host answers `403` to every other request with no signature, and so',
     'does a proxy that blocks it. Then open no upload. Tell the person that their assistant',
-    'needs network access to this host, a setting the About page of MemorySmith names for',
+    'needs network access to this host, a setting the About page of Senda Context Memory names for',
     "each assistant, and that they can attach the file from the note's editor. The skill",
     `\`${KEEP_FILES_SKILL}\` has the rest of the method.`,
   ].join('\n');

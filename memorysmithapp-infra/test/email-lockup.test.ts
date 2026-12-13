@@ -27,6 +27,6 @@ describe('the signature of the messages of the pool', () => {
   it('is the PNG the site serves, at the width a message shows it', () => {
     expect(bytesHash(read(EMAIL_LOCKUP.png))).toBe(record.pngSha256);
     expect(record.width).toBe(EMAIL_LOCKUP.width);
-    expect(record.height).toBe(32);
+    expect(record.height).toBe(20);
   });
 });

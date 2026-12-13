@@ -1,0 +1,362 @@
+/* Senda Context Memory: the SendaLab identity over the interface.
+ *
+ * The source of every value here is the SendaLab design system
+ * (sendalab-project/design-system: tokens/tokens.css, styles/marca.css), and its
+ * reference layout is the landing page "o caminho até a luz". This file is
+ * imported after styles.css and changes the product in two places only:
+ *
+ *   1. the values of @layer tokens, re-declared later in the same layer, so every
+ *      screen takes the palette, the type and the radii without being touched;
+ *   2. the shell: the header, the menu as a floating pill of glass, the buttons
+ *      as pills, and the sign-in as a black section where the one holographic
+ *      highlight of the screen is the button that enters.
+ *
+ * The palette: névoa #E3E4E5, black #0B0B0C and white; the only accent is the
+ * holographic gradient, and it appears only where it matters: the smile of the
+ * symbol, and the sign-in action. Everywhere else the solid primary #5B4BDB
+ * acts, as the design system prescribes for a back office.
+ *
+ * Keeping it in one file keeps the fork's diff from upstream small: a merge from
+ * memorysmithapp/memorysmithapp touches styles.css, and this file stays ours.
+ */
+
+/* The faces of the brand, served with the bundle and never from a font service. */
+@font-face {
+  font-family: 'Funnel Display';
+  src: url('/fonts/funnel-display.woff2') format('woff2');
+  font-weight: 300 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('/fonts/funnel-sans.woff2') format('woff2');
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* The brand itself, for the rules of the shell below. */
+    --brand-black: #0b0b0c;
+    --brand-mist: #e3e4e5;
+    --brand-white: #ffffff;
+    --brand-holo: linear-gradient(115deg, #7de6ff 0%, #5b7cff 35%, #a65cff 65%, #ff5cb8 100%);
+    --brand-holo-loop: linear-gradient(115deg, #5fd6ff, #5b7cff 35%, #a65cff 65%, #ff5cb8, #5fd6ff);
+    --brand-holo-glow: 0 12px 30px rgba(130, 100, 255, 0.45);
+    --brand-holo-glow-hover: 0 16px 38px rgba(166, 92, 255, 0.6);
+    --brand-holo-inset:
+      inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 -3px 8px rgba(60, 20, 140, 0.3);
+    --brand-holo-text-shadow: 0 1px 2px rgba(40, 10, 90, 0.3);
+    --brand-glass: blur(18px) saturate(1.3);
+    --brand-glass-bg: rgba(255, 255, 255, 0.55);
+    --brand-glass-edge: rgba(255, 255, 255, 0.9);
+    --brand-glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.08), inset 0 1px 0 #ffffff;
+    --brand-dark-glass-bg: rgba(255, 255, 255, 0.06);
+    --brand-dark-glass-edge: rgba(255, 255, 255, 0.14);
+    --brand-dark-text: #ffffff;
+    --brand-dark-text-soft: #c9cbce;
+    --brand-dark-surface: #141518;
+    --brand-glow-violet: rgba(166, 92, 255, 0.28);
+    --brand-glow-blue: rgba(91, 124, 255, 0.22);
+    --brand-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+    /* The palette of the product, in the values of the design system. */
+    --bg: #e3e4e5;
+    --surface: #ffffff;
+    --border: #c9cbcf;
+    --text: #141416;
+    --text-soft: #4b4e53;
+    --accent: #5b4bdb;
+    --accent-soft: #e9e7fb;
+    --accent-hover: #4536b8;
+    --on-accent: #ffffff;
+    --chosen: #141416;
+    --on-chosen: #ffffff;
+    --box-edge: #b9bbc0;
+    --menu-shadow: 0 18px 44px rgba(20, 20, 30, 0.14), 0 0 0 1px rgba(20, 20, 30, 0.06);
+    --scrim: rgba(11, 11, 12, 0.45);
+    /* What the old brand called the signal: the pink end of the holographic. */
+    --signal: #ff5cb8;
+    --on-signal: #141416;
+    --signal-ink: #b4237a;
+    --wordmark-signal: #4b4e53;
+    --danger: #b3261e;
+    --pending: #a3a5aa;
+    --code-bg: #f1f1f3;
+    --token-keyword: #5b4bdb;
+    --token-string: #b4237a;
+    --token-number: #0f6b2c;
+    --token-comment: #5f6267;
+    --token-punctuation: #4b4e53;
+    --seq-seed: #d6d0f7;
+    --seq-growing: #8f83ea;
+    --seq-evergreen: #5b4bdb;
+    --cat-1: #ff5cb8;
+    --cat-2: #5b4bdb;
+    --cat-other: #8e9196;
+    --val-other: #8e9196;
+    --palette-4: #5b7cff;
+    --palette-5: #8e9196;
+    --palette-11: #7de6ff;
+    --palette-none: #141416;
+    --menu-shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --paper-shadow: 0 1px 3px rgba(20, 20, 30, 0.12);
+
+    /* The type of the brand: Funnel Display for what is a title, Funnel Sans for the rest. */
+    --sans: 'Funnel Sans', 'Segoe UI', system-ui, sans-serif;
+    --display: 'Funnel Display', 'Segoe UI', system-ui, sans-serif;
+
+    /* Rounder, as the brand draws: a field 18, an item 20, a card 28 on the
+       landing page; the back office keeps controls at 8 and grows the rest. */
+    --radius-xl: 14px;
+    --radius-2xl: 22px;
+    --radius-3xl: 28px;
+
+    --callout-info: 91, 75, 219;
+  }
+
+  @media screen {
+    :root[data-theme='dark'] {
+      --brand-glass-bg: rgba(20, 21, 24, 0.6);
+      --brand-glass-edge: rgba(255, 255, 255, 0.12);
+      --brand-glass-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+      --bg: #0b0b0c;
+      --surface: #141518;
+      --border: #26282c;
+      --text: #f1f1f2;
+      --text-soft: #c9cbce;
+      --accent: #a65cff;
+      --accent-soft: #241a3a;
+      --accent-hover: #bb85ff;
+      --on-accent: #0b0b0c;
+      --track: #1d1e22;
+      --chosen: #f1f1f2;
+      --on-chosen: #0b0b0c;
+      --hover: #1d1e22;
+      --box-edge: #34363b;
+      --menu-shadow: 0 18px 44px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+      --scrim: rgba(0, 0, 0, 0.65);
+      --signal: #ff5cb8;
+      --on-signal: #0b0b0c;
+      --wordmark-signal: #c9cbce;
+      --pending: #5a5d63;
+      --code-bg: #111214;
+      --token-keyword: #b98aff;
+      --token-string: #ff8fcf;
+      --token-number: #4fc07f;
+      --token-comment: #8e9196;
+      --token-punctuation: #c9cbce;
+      --seq-seed: #3a2f6e;
+      --seq-growing: #7d6fe8;
+      --seq-evergreen: #c9c0ff;
+      --cat-1: #ff5cb8;
+      --cat-2: #7d6fe8;
+      --cat-other: #5a5d63;
+      --val-other: #5a5d63;
+      --palette-4: #7d8cff;
+      --palette-5: #8e9196;
+      --palette-11: #7de6ff;
+      --palette-none: #f1f1f2;
+      --callout-info: 166, 140, 255;
+    }
+  }
+
+  .password-screen {
+    --ml-page: #e3e4e5;
+    --ml-form: #ffffff;
+    --ml-border: #c9cbcf;
+    --ml-heading: #141416;
+    --ml-body: #4b4e53;
+    --ml-primary: #5b4bdb;
+    --ml-on-primary: #ffffff;
+    --ml-error: #b3261e;
+    --ml-error-bg: #fdf3f2;
+  }
+}
+
+/* Titles in Funnel Display, tight: the voice of the brand. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+}
+
+/* The button: a pill, as the brand draws every action. */
+@layer primitives {
+  .button {
+    border-radius: var(--radius-pill);
+    font-family: var(--sans);
+    font-weight: 500;
+  }
+  .button.is-primary:hover:not(:disabled) {
+    background: var(--accent-hover);
+  }
+}
+
+/* ── The shell ─────────────────────────────────────────────────────────────── */
+
+/* The header sits on the mist, with no plate and no rule under it: the page is
+   one surface, as on the landing page. */
+.app-header {
+  background: transparent;
+  border-bottom: 0;
+  padding: 0 var(--shell-margin, 28px);
+}
+
+/* The symbol carries the brand; the name follows it in lower case, the voice of
+   "senda lab", with the second words in the soft tone. */
+.brand-symbol {
+  height: 24px;
+}
+.brand-word {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  text-transform: lowercase;
+}
+.brand-suffix {
+  color: var(--wordmark-signal);
+  font-weight: 500;
+}
+
+/* The menu of the product: a floating pill of glass, centred, as the landing
+   page's menu. The open entry is the black pill; the cursor is a lighter fill. */
+.app-menu-row {
+  background: transparent;
+  border-bottom: 0;
+  padding: 2px 20px 12px;
+}
+.top-menu {
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--brand-glass-edge);
+  border-radius: var(--radius-pill);
+  background: var(--brand-glass-bg);
+  -webkit-backdrop-filter: var(--brand-glass);
+  backdrop-filter: var(--brand-glass);
+  box-shadow: var(--brand-glass-shadow);
+}
+.top-menu-item {
+  height: 36px;
+  padding: 0 14px;
+  border-bottom: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--sans);
+  transition:
+    background-color 200ms var(--brand-ease-out),
+    color 200ms var(--brand-ease-out);
+}
+.top-menu-item:hover {
+  background: var(--hover);
+}
+.top-menu-item.active {
+  background: var(--chosen);
+  color: var(--on-chosen);
+  border-bottom-color: transparent;
+}
+.top-menu-item:focus-visible {
+  box-shadow: var(--focus-ring);
+}
+
+/* ── The sign-in: a black section, the symbol on it, and the one highlight ─── */
+
+.login-screen {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--brand-black);
+  color: var(--brand-dark-text);
+}
+/* The light at the end of the path: two soft glows of the holographic. */
+.login-screen::before {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(40% 40% at 75% 20%, var(--brand-glow-violet), transparent 70%),
+    radial-gradient(35% 35% at 20% 85%, var(--brand-glow-blue), transparent 70%);
+}
+.login-card {
+  max-width: 26rem;
+  padding: 3rem 2.5rem;
+  border: 1px solid var(--brand-dark-glass-edge);
+  border-radius: var(--radius-3xl);
+  background: var(--brand-dark-glass-bg);
+  -webkit-backdrop-filter: var(--brand-glass);
+  backdrop-filter: var(--brand-glass);
+  color: var(--brand-dark-text);
+}
+/* The symbol for the dark, whatever the theme: the section is black. */
+.login-screen .symbol-light {
+  display: none;
+}
+.login-screen .symbol-dark {
+  display: inline;
+}
+.login-symbol {
+  height: 44px;
+}
+.login-card h1 {
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: var(--brand-dark-text);
+}
+.login-card h1 .brand-suffix {
+  color: var(--brand-dark-text-soft);
+}
+.login-tagline,
+.login-hint {
+  color: var(--brand-dark-text-soft);
+}
+.login-form input {
+  border-color: var(--brand-dark-glass-edge);
+  background: var(--brand-dark-surface);
+  color: var(--brand-dark-text);
+}
+
+/* The action that enters: the holographic pill, with the dark dot of the
+   symbol at its end. The one highlight of the screen. */
+.login-screen .button.is-primary {
+  min-height: 52px;
+  border: 0;
+  color: var(--brand-white);
+  font-size: var(--text-lg);
+  text-shadow: var(--brand-holo-text-shadow);
+  background: var(--brand-holo-loop);
+  background-size: 250% 100%;
+  box-shadow: var(--brand-holo-glow), var(--brand-holo-inset);
+  animation: brand-shine 7s ease-in-out infinite alternate;
+  transition:
+    transform 300ms var(--brand-ease-out),
+    box-shadow 300ms var(--brand-ease-out);
+}
+.login-screen .button.is-primary:hover:not(:disabled) {
+  background: var(--brand-holo-loop);
+  background-size: 250% 100%;
+  transform: translateY(-2px);
+  box-shadow: var(--brand-holo-glow-hover), var(--brand-holo-inset);
+}
+
+@keyframes brand-shine {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-screen .button.is-primary {
+    animation: none;
+  }
+}

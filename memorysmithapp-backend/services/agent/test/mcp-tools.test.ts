@@ -666,7 +666,7 @@ describe('an agent working from a stale list of tools is told so (#261, RN-AGT-0
   it('gives the step of ChatGPT to ChatGPT, and both to a connector it does not know', async () => {
     const asChatgpt = gateways({ access: { connector: async () => chatgpt } });
     const answer = (await asChatgpt.call('whoami', {}, caller)).content[0]?.text ?? '';
-    expect(answer).toContain('Plugins → MemorySmith.app');
+    expect(answer).toContain('Plugins → Senda Context Memory');
     expect(answer).not.toContain('Atualizar lista de ferramentas');
 
     const unknown = gateways({ access: { connector: async () => null } });
@@ -1282,7 +1282,7 @@ describe('The MCP transport', () => {
 
   it('says who it is: a title, a description, PNG icons and the website of its site', async () => {
     const { serverInfo } = await initialize({}, undefined, 'https://memorysmith.app');
-    expect(serverInfo.title).toBe('MemorySmith.app');
+    expect(serverInfo.title).toBe('Senda Context Memory');
     expect(serverInfo.description).toBe(
       'Structured knowledge we build and keep with the AI assistants we already use every day.',
     );
@@ -1301,7 +1301,7 @@ describe('The MCP transport', () => {
       commit: 'a1b2c3d',
     };
     const { serverInfo } = await initialize({}, staging, 'https://stg.memorysmith.app');
-    expect(serverInfo.title).toBe('MemorySmith.app (staging)');
+    expect(serverInfo.title).toBe('Senda Context Memory (staging)');
     expect(serverInfo.version).toBe('0.9.0-rc.1+a1b2c3d');
     expect(
       serverInfo.icons?.every((icon) => icon.src.startsWith('https://stg.memorysmith.app/')),
@@ -1750,7 +1750,7 @@ describe('the connector declares where it runs, outside production', () => {
     const result = await handshake();
     // The instructions are sent in production too, for the skills, and never
     // with a word about the environment.
-    expect(result.instructions).not.toContain('environment of MemorySmith');
+    expect(result.instructions).not.toContain('environment of Senda Context Memory');
     expect(result.instructions).not.toContain('disposable');
     const answer = (await gateways().call('whoami', {}, caller)).content[0]?.text ?? '';
     expect(answer).not.toContain('## Where this is');

@@ -36,6 +36,6 @@ describe('the icon of the site (#389)', () => {
 
   it('is listed after the PNGs and before the SVG, the PNGs larger first', () => {
     const order = [...page.matchAll(/<link rel="icon"[^>]*href="([^"]+)"/g)].map((m) => m[1]);
-    expect(order).toEqual(['/symbol-192.png', '/symbol-48.png', '/favicon.ico', '/symbol.svg']);
+    expect(order).toEqual(['/symbol-192.png', '/symbol-48.png', '/favicon.ico', '/favicon.svg']);
   });
 });

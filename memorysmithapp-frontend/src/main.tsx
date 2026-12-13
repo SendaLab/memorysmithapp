@@ -14,6 +14,8 @@ import './i18n';
 // The stylesheets of the renderer and of KaTeX are not here: the first note a
 // screen draws places them before this one (shared/lib/reading-styles.ts).
 import './styles.css';
+// The SendaLab identity, over the values and the shell of styles.css.
+import './brand-sendalab.css';
 
 const container = document.getElementById('root');
 if (!container) throw new Error('missing #root element');

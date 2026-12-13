@@ -38,15 +38,15 @@ describe('the messages the pool sends', () => {
       for (const locale of ['pt_BR', 'en_US']) {
         const { html } = compose(source, locale);
         expect(html.split('{####}')).toHaveLength(2);
-        expect(html).toMatch(/letter-spacing:1px;color:#0E1526;">\{####\}<\/td>/);
+        expect(html).toMatch(/letter-spacing:1px;color:#141416;">\{####\}<\/td>/);
       }
     }
   });
 
   it('hand over an account with the e-mail it signs in with, called an e-mail', () => {
     const invitation = compose('CustomMessage_AdminCreateUser', 'en_US');
-    expect(invitation.subject).toBe('Your MemorySmith account');
-    expect(invitation.html).toMatch(/letter-spacing:1px;color:#0E1526;">\{username\}<\/td>/);
+    expect(invitation.subject).toBe('Your Senda Context Memory account');
+    expect(invitation.html).toMatch(/letter-spacing:1px;color:#141416;">\{username\}<\/td>/);
     expect(invitation.html).toContain('>E-mail</td>');
     expect(invitation.html.replace('{username}', '')).not.toMatch(/username/i);
     expect(invitation.html).toContain('href="https://memorysmith.app"');
@@ -65,19 +65,19 @@ describe('the messages the pool sends', () => {
     expect(compose('CustomMessage_ForgotPassword', 'en_US').html).toContain('<html lang="en-US">');
     expect(compose('CustomMessage_ForgotPassword', 'pt_BR').html).toContain('<html lang="pt-BR">');
     expect(compose('CustomMessage_ForgotPassword', undefined).subject).toBe(
-      'Seu código do MemorySmith para definir uma nova senha',
+      'Seu código do Senda Context Memory para definir uma nova senha',
     );
     expect(compose('CustomMessage_ForgotPassword', 'fr_FR').html).toContain('<html lang="pt-BR">');
   });
 
   it('send the person to the site of the environment, with its signature, and say which environment outside production', () => {
     const invitation = compose('CustomMessage_AdminCreateUser', 'pt_BR', STAGING);
-    expect(invitation.subject).toBe('[staging] Sua conta no MemorySmith');
+    expect(invitation.subject).toBe('[staging] Sua conta no Senda Context Memory');
     expect(invitation.html).toContain('Entre em stg.memorysmith.app');
     expect(invitation.html).toContain('href="https://stg.memorysmith.app"');
     expect(invitation.html).toContain('src="https://stg.memorysmith.app/email/lockup.png"');
     expect(compose('CustomMessage_AdminCreateUser', 'pt_BR').subject).toBe(
-      'Sua conta no MemorySmith',
+      'Sua conta no Senda Context Memory',
     );
   });
 
